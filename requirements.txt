@@ -1,5 +1,8 @@
-pypdf
 chromadb
-ollama
 python-dotenv
-pdf2image
+requests
+unstructured
+langchain-core
+langchain-openai
+langchain-chroma
+openai

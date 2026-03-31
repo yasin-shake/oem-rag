@@ -1,0 +1,25 @@
+# Environment / secrets
+.env
+
+# Vector database (rebuilt locally via ingest)
+.chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Claude Code internals
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
