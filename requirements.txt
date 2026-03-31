@@ -1,0 +1,5 @@
+pypdf
+chromadb
+ollama
+python-dotenv
+pdf2image
